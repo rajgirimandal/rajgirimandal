@@ -148,7 +148,6 @@ A technology-driven agriculture project exploring sensor-based monitoring, micro
 </p>
 
 - Participated in Rashtriya Bal Vaigyanik Pradarshani 2025–26 in Pune.
-- Participated in Google Exchange Hackathon with Team Atlas.
 - Selected for the Student Innovator Program (SIP).
 - Participated in student innovation exhibitions and technology competitions.
 
