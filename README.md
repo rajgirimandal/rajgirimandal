@@ -1,30 +1,74 @@
+<div align="center">
+
 # Rajgiri Mandal
 
-**Software Developer · AI, Computer Vision & Embedded Systems**  
-Siliguri, West Bengal, India · [LinkedIn](https://linkedin.com/in/rajgiri-mandal-901580448) · [Email](mailto:girirajmandal1234@gmail.com)
+**AI & Robotics Developer · Computer Vision · Embedded Systems · Full-Stack Engineering**
+
+Building practical software and intelligent systems that connect AI with the real world.
+
+[Siliguri, West Bengal, India](https://www.google.com/maps/search/?api=1&query=Siliguri%2C+West+Bengal%2C+India) · [GitHub](https://github.com/rajgirimandal) · [Email](mailto:girirajmandal1234@gmail.com)
+
+</div>
 
 ---
 
-I build full-stack web applications, real-time computer vision pipelines, and microcontroller-based hardware systems. Currently focused on bridging edge AI and physical robotics.
+## About
 
-### Selected Projects
+I build projects across **computer vision, AI-powered applications, web development, and embedded systems**. My work focuses on turning technical ideas into usable prototypes, especially in education, robotics, and smart agriculture.
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[Focus AI](https://github.com/rajgirimandal/FOUCS-AI)** | Real-time classroom attention and posture monitoring system using browser and edge computer vision. | `Python` `JavaScript` `TensorFlow.js` `MoveNet` `MediaPipe` `COCO-SSD` |
-| **ATLAS Teacher V3** | Autonomous AI classroom assistant combining LLM orchestration, streaming Edge-TTS voice, OpenCV/MediaPipe gesture tracking, and wireless Smart Board control. | `Python` `FastAPI` `OpenCV` `MediaPipe` `Arduino` `ESP8266` |
-| **FarmKing** | Automated smart agriculture prototype with real-time soil moisture, ultrasonic, and fire detection sensors. | `C++` `Arduino Uno / R4 WiFi` `ESP8266` `IoT Sensors` |
+- Developing computer-vision systems for real-world monitoring.
+- Exploring AI assistants that connect language models, voice, vision, and hardware.
+- Building full-stack applications and sensor-based prototypes.
+- Interested in applied AI, robotics, and edge computing.
 
-### Tech Stack
+## Featured Projects
 
-* **Languages:** `Python` `JavaScript` `C++` `Java` `HTML5` `CSS3`
-* **Web & Backend:** `Node.js` `Express` `FastAPI` `React` `Next.js` `Tailwind CSS` `SQLite` `Firebase`
-* **AI & Vision:** `OpenCV` `MediaPipe` `TensorFlow.js` `MoveNet` `Edge-TTS`
-* **Hardware & IoT:** `Arduino` `ESP32` `ESP8266` `Sensor Integration`
-* **Tools:** `Git` `GitHub` `VS Code` `Linux`
+| Project | What it does | Technologies |
+|---|---|---|
+| **Focus AI** | Classroom attention and posture-monitoring system using browser-based and edge computer vision. | JavaScript, Python, TensorFlow.js, MoveNet, MediaPipe, COCO-SSD |
+| **ATLAS Teacher V3** | AI teaching-assistant prototype combining LLM orchestration, voice interaction, gesture tracking, and smartboard control. | Python, FastAPI, OpenCV, MediaPipe, Node.js, Arduino |
+| **FarmKing** | Smart-agriculture prototype using sensor inputs for soil-moisture monitoring and environmental detection. | C++, Arduino Uno, ESP8266, IoT sensors |
 
-### Recognition
+> Project descriptions reflect the current prototypes. See each repository for implementation details, limitations, setup instructions, and progress.
 
-* **1st Prize, DevHack 2026** — Google Developer Groups (GDG) Siliguri (DevFest Siliguri)
-* **National Exhibitor, KVS National Science Exhibition (RSBVP 2025–26)** — Exhibited Focus AI in Pune
-* **Top 1000, School Innovation Marathon & Student Innovator Program (SIP)** — Atal Innovation Mission (Team FarmKing)
+## Technical Skills
+
+**Languages**  
+Python · JavaScript · C++ · Java · HTML · CSS
+
+**AI & Computer Vision**  
+OpenCV · MediaPipe · TensorFlow.js · MoveNet · COCO-SSD · LLM integration
+
+**Web & Backend**  
+Node.js · Express · FastAPI · React · SQLite · Firebase
+
+**Embedded & IoT**  
+Arduino · ESP8266 · Sensor integration · Serial communication
+
+**Tools**  
+Git · GitHub · VS Code · Linux
+
+## Recognition
+
+- DevFest / GDG Siliguri — participation and project recognition.
+- KVS National Science Exhibition (RSBVP 2025–26) — Focus AI exhibition.
+- School Innovation Marathon / Student Innovator Program — FarmKing recognition.
+
+## Currently Building
+
+**ATLAS Teacher V3** — an AI teaching-assistant prototype exploring voice-based interaction, computer vision, and hardware integration.
+
+## What I Value
+
+- Working prototypes over inflated claims.
+- Clear documentation and reproducible setup steps.
+- Practical problem-solving and measurable progress.
+- Learning by building, testing, and improving.
+
+---
+
+<div align="center">
+
+**Open to learning, collaboration, and meaningful engineering projects.**
+
+</div>
